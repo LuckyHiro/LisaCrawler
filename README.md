@@ -25,7 +25,7 @@ A python based web crawler for recon and archive purposes. It takes a target sit
 ## Info:
 - Works on windows / linux
 
-- Setup.py adds lisacrawler to your PATH
+- Setup.py adds lisacrawler to your PATH + installs needed py libs
 
 # Features:
 
