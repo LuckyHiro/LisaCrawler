@@ -1,5 +1,6 @@
 # LisaCrawler
-A python based web crawler for recon and archive purposes
+
+A python based web crawler for recon and archive purposes. It takes a target site, fully scans it, and then outputs all findings in text files for you to read in what ever dirc you selected as the output.
 
 ## Info:
 - Works on windows / linux
@@ -21,3 +22,5 @@ A python based web crawler for recon and archive purposes
 - Custom header support
 
 - Custom delay timer
+
+- Custom Cookie Import
