@@ -24,3 +24,5 @@ A python based web crawler for recon and archive purposes. It takes a target sit
 - Custom delay timer
 
 - Custom Cookie Import
+
+- Checks and records crt.sh subdomains 
