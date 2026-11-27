@@ -9,7 +9,7 @@
    d8.-=. ,==-.:888b         88        `88'   88'  YP d8' `8b  
    >8 `~` :`~' d8888         88         88    `8bo.   88ooo88            LisaCrawler
    88         ,88888         88         88      `Y8b. 88~~~88               v1.0
-   88b. `-~  ':88888         88booo.   .88.   db   8D 88   88  
+   88b. `-~  ':88888         88booo.   .88.   db   8D 88   88   github.com/LuckyHiro/LisaCrawler 
    888b ~==~ .:88888         Y88888P Y888888P `8888Y' YP   YP  
    88888o--:':::8888      
    `88888| :::' 8888b                .o88b. d8888b.  .d8b.  db   d8b   db db      d88888b d8888b.
