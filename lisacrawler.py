@@ -53,6 +53,12 @@ def main():
     probe_paths = ask_yes_no("Probe common sensitive paths?", default="n")
     use_crtsh = ask_yes_no("Enumerate subdomains via crt.sh?", default="n")
     screenshots = ask_yes_no("Capture screenshots per page?", default="n")
+    nmap_mode = None
+    if ask_yes_no("Run nmap port scan?", default="n"):
+        print("  1: Full -sV scan (all ports, slow)")
+        print("  2: Top 1000 ports (faster)")
+        nmap_choice = input("Nmap mode [1/2]: ").strip()
+        nmap_mode = "full" if nmap_choice == "1" else "top"
     import_cookies = ask_yes_no("Import cookies for authenticated crawling?", default="n")
     cookie_str = ""
     if import_cookies:
@@ -72,7 +78,7 @@ def main():
 
     crawl(session, site, output_folder, delay, max_pages,
           extract_images, extract_scripts, extract_info, render_js,
-          use_wayback, probe_paths, use_crtsh, screenshots)
+          use_wayback, probe_paths, use_crtsh, screenshots, nmap_mode)
 
 
 if __name__ == "__main__":

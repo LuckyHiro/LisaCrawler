@@ -8,6 +8,7 @@ from .Fingerprint import write_fingerprint
 from .Parser import PageParser, slugify
 from .Recon import gather_sitemap_urls, fetch_wayback_urls, probe_common_paths, fetch_crtsh_urls
 from . import Extract
+from .Nmap import run_nmap_scan
 
 
 def page_is_sparse(parser):
@@ -19,7 +20,7 @@ def page_is_sparse(parser):
 def crawl(session, site, output_folder, delay, max_pages,
           extract_images, extract_scripts, extract_info, render_js=False,
           use_wayback=False, probe_paths=False, use_crtsh=False,
-          screenshots=False):
+          screenshots=False, nmap_mode=None):
     images_dir = os.path.join(output_folder, "images")
     text_dir = os.path.join(output_folder, "text")
     scripts_dir = os.path.join(output_folder, "scripts")
@@ -35,6 +36,8 @@ def crawl(session, site, output_folder, delay, max_pages,
         probe_common_paths(session, site, delay, output_folder)
     if use_crtsh:
         fetch_crtsh_urls(session, site, delay, output_folder)
+    if nmap_mode:
+        run_nmap_scan(site, output_folder, top_ports=(nmap_mode == "top"))
 
     site_host = urlparse(site).netloc
     seeds = gather_sitemap_urls(session, site, output_folder, delay)
